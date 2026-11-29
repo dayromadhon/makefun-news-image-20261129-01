@@ -1,14 +1,15 @@
-// The World Today — 29 November 2026.
+// The World Today — 29 November 2026, v2 (denser front page).
 //
-// This entry ships as a finished front page: entry.png, drawn as an HTML
-// page and rendered once to a 1024x1024 PNG. The program below is only the
-// hand-in step. It copies entry.png into the grader's output folder,
-// byte for byte, after checking the file really is a PNG.
+// The finished front page lives in this repository as entry.png: it was
+// drawn as page.html and rendered once, at build time, to a 1024x1024 PNG.
+// This program is only the hand-in step. It reads entry.png, checks that
+// it really is a PNG and that it fits the 1 MiB limit, and writes the same
+// bytes into the grader's output folder.
 //
-// The copy is the whole job on purpose. Rendering happens at build time, so
-// a run needs no network, no clock and no random numbers: run it twice and
-// both outputs are identical. The output folder is created when missing and
-// never removed first, because the grader may mount it.
+// Keeping the render at build time is deliberate. A run then needs no
+// network, no clock and no random numbers, so two runs always write
+// identical bytes. The output folder is created when missing and is never
+// removed first, because the grader may mount it as a volume.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 

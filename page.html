@@ -7,68 +7,62 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body { width: 1024px; height: 1024px; background: #f6f1e3; color: #161616;
          font-family: "Liberation Serif", Georgia, serif; overflow: hidden; }
-  .sheet { width: 1024px; height: 1024px; padding: 14px 32px 10px; }
-
-  /* Masthead */
-  .kicker { font-family: "Liberation Sans", Arial, sans-serif; font-size: 13px;
-            letter-spacing: 5px; text-transform: uppercase; color: #1b2a4a;
+  .sheet { width: 1024px; height: 1024px; padding: 6px 26px 6px; }
+  .kicker { font-family: "Liberation Sans", Arial, sans-serif; font-size: 11px;
+            letter-spacing: 4px; text-transform: uppercase; color: #1b2a4a;
             text-align: center; font-weight: 700; }
-  h1 { font-size: 66px; line-height: 1; font-weight: 900; text-align: center;
-       letter-spacing: 1px; margin: 2px 0 3px; }
-  .tagline { font-family: "Liberation Sans", Arial, sans-serif; font-size: 13px;
-             letter-spacing: 3px; text-align: center; color: #555;
-             border-bottom: 4px double #161616; padding-bottom: 7px; }
-
-  /* Date banner */
+  h1 { font-size: 52px; line-height: 1; font-weight: 900; text-align: center;
+       letter-spacing: 1px; margin: 1px 0 2px; }
+  .tagline { font-family: "Liberation Sans", Arial, sans-serif; font-size: 11px;
+             letter-spacing: 2px; text-align: center; color: #555;
+             border-bottom: 3px double #161616; padding-bottom: 5px; }
   .datebar { background: #1b2a4a; color: #fff; text-align: center;
              font-family: "Liberation Sans", Arial, sans-serif; font-weight: 700;
-             font-size: 29px; letter-spacing: 5px; padding: 8px 0; margin: 9px 0 11px; }
+             font-size: 26px; letter-spacing: 4px; padding: 6px 0; margin: 5px 0 7px; }
   .datebar span { color: #f2c14e; }
-
-  /* Lead story: Spain votes */
-  .lead { display: flex; gap: 20px; border-bottom: 2px solid #161616; padding-bottom: 10px; }
-  .lead .txt { flex: 1; }
-  .eyebrow { font-family: "Liberation Sans", Arial, sans-serif; font-size: 14px;
+  .eyebrow { font-family: "Liberation Sans", Arial, sans-serif; font-size: 11px;
              font-weight: 700; letter-spacing: 2px; color: #a31621;
              text-transform: uppercase; }
-  .lead h2 { font-size: 41px; line-height: 1.0; font-weight: 900; margin: 4px 0 6px; }
-  .lead p { font-size: 18px; line-height: 1.3; }
+  .lead { display: flex; gap: 16px; border-bottom: 2px solid #161616; padding-bottom: 8px; }
+  .lead .txt { flex: 1; }
+  .lead h2 { font-size: 36px; line-height: 1.0; font-weight: 900; margin: 3px 0 5px; }
+  .lead p { font-size: 16.5px; line-height: 1.28; }
   .lead p b { color: #a31621; }
-  .lead .polls { font-family: "Liberation Sans", Arial, sans-serif; font-size: 14.5px;
-                 line-height: 1.35; margin-top: 7px; color: #333;
-                 border-top: 1px solid #999; padding-top: 6px; }
-  .lead .art { flex: 0 0 300px; }
-  .lead .cap { font-family: "Liberation Sans", Arial, sans-serif; font-size: 12px;
-               color: #555; text-align: center; margin-top: 2px; }
-
-  /* Middle row: two stories */
-  .mid { display: flex; gap: 24px; padding: 10px 0 9px; border-bottom: 2px solid #161616; }
+  .polls { font-family: "Liberation Sans", Arial, sans-serif; font-size: 13px;
+           line-height: 1.3; margin-top: 5px; color: #333;
+           border-top: 1px solid #999; padding-top: 5px; }
+  .lead .art { flex: 0 0 250px; }
+  .cap { font-family: "Liberation Sans", Arial, sans-serif; font-size: 11px;
+         color: #555; text-align: center; margin-top: 1px; }
+  .mid { display: flex; gap: 20px; padding: 7px 0; border-bottom: 2px solid #161616; }
   .mid .story { flex: 1; }
-  .mid .story + .story { border-left: 1px solid #999; padding-left: 24px; }
-  .mid h3 { font-size: 25px; line-height: 1.05; font-weight: 900; margin: 4px 0 5px; }
-  .mid p { font-size: 16.5px; line-height: 1.28; }
-  .mid .art { margin-top: 6px; }
-
-  /* Third row: US-Iran strip */
-  .strip { display: flex; gap: 18px; padding: 9px 0; border-bottom: 2px solid #161616; align-items: center; }
+  .mid .story + .story { border-left: 1px solid #999; padding-left: 20px; }
+  .mid h3 { font-size: 21px; line-height: 1.05; font-weight: 900; margin: 3px 0 4px; }
+  .mid p { font-size: 14.5px; line-height: 1.25; }
+  .strip { display: flex; gap: 14px; padding: 6px 0; border-bottom: 2px solid #161616; align-items: center; }
   .strip .txt { flex: 1; }
-  .strip h3 { font-size: 24px; line-height: 1.05; font-weight: 900; margin: 3px 0 4px; }
-  .strip p { font-size: 16px; line-height: 1.28; }
-  .strip .art { flex: 0 0 210px; }
-
-  /* In brief */
-  .briefs { padding-top: 8px; }
-  .briefs h4 { font-family: "Liberation Sans", Arial, sans-serif; font-size: 14px;
-               letter-spacing: 3px; color: #a31621; text-transform: uppercase; margin-bottom: 5px; }
-  .briefs ul { list-style: none; columns: 2; column-gap: 28px; }
-  .briefs li { font-size: 16px; line-height: 1.32; margin-bottom: 7px;
-               padding-left: 14px; position: relative; }
-  .briefs li::before { content: "■"; position: absolute; left: 0; top: 1px;
-                       font-size: 9px; color: #1b2a4a; }
-  .briefs li b { font-family: "Liberation Sans", Arial, sans-serif; font-size: 13.5px; }
-
-  .foot { font-family: "Liberation Sans", Arial, sans-serif; font-size: 11.5px;
-          color: #666; text-align: center; margin-top: 12px; letter-spacing: 1px; }
+  .strip h3 { font-size: 20px; line-height: 1.05; font-weight: 900; margin: 2px 0 3px; }
+  .strip p { font-size: 14px; line-height: 1.25; }
+  .strip .art { flex: 0 0 150px; }
+  .gridhead { font-family: "Liberation Sans", Arial, sans-serif; font-size: 12px;
+              letter-spacing: 2px; color: #a31621; text-transform: uppercase;
+              font-weight: 700; margin: 5px 0 5px; }
+  .gridhead span { color: #555; letter-spacing: 1px; font-weight: 400; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+  .card { border: 1px solid #b9b09a; background: #fffdf4; padding: 5px 7px 4px;
+          height: 64px; overflow: hidden; }
+  .card .tag { font-family: "Liberation Sans", Arial, sans-serif; font-size: 8px;
+               font-weight: 700; letter-spacing: 1.5px; color: #1b2a4a;
+               text-transform: uppercase; }
+  .card .tag i { display: inline-block; width: 7px; height: 7px; background: #a31621;
+                 margin-right: 4px; }
+  .card h5 { font-family: "Liberation Sans", Arial, sans-serif; font-size: 11px;
+             line-height: 1.12; font-weight: 700; margin: 2px 0 2px; }
+  .card p { font-family: "Liberation Sans", Arial, sans-serif; font-size: 8.5px;
+            line-height: 1.2; color: #333; }
+  .foot { font-family: "Liberation Sans", Arial, sans-serif; font-size: 10.5px;
+          color: #666; text-align: center; margin-top: 4px; letter-spacing: 0.5px; }
+  .foot b { color: #1b2a4a; }
 </style>
 </head>
 <body>
@@ -76,7 +70,7 @@
 
   <div class="kicker">The world in one page &mdash; Sunday edition</div>
   <h1>THE WORLD TODAY</h1>
-  <div class="tagline">ONE DAY &middot; ONE PAGE &middot; EVERY STORY CHECKED AGAINST LIVE REPORTING</div>
+  <div class="tagline">ONE DAY &middot; ONE PAGE &middot; 32 STORIES &middot; EVERY STORY CHECKED AGAINST LIVE REPORTING</div>
 
   <div class="datebar">SUNDAY <span>29 NOVEMBER 2026</span></div>
 
@@ -85,25 +79,22 @@
       <div class="eyebrow">Lead &middot; Spain &middot; Voting today</div>
       <h2>SPAIN GOES TO THE POLLS</h2>
       <p>Spaniards vote today in a snap general election that could end
-      <b>Pedro S&aacute;nchez&rsquo;s</b> eight years as prime minister. His Socialists
-      called the vote after Congress rejected his housing decrees in October.</p>
-      <div class="polls">Final polls: Feij&oacute;o&rsquo;s conservative PP about <b>31%</b>,
-      S&aacute;nchez&rsquo;s PSOE about <b>29%</b>, far-right Vox about <b>18%</b>.
-      Nearly every survey puts the PP and Vox together past the
-      <b>176 seats</b> needed for a majority in the 350-seat Congress.
-      Results come in tonight.</div>
+      <b>Pedro S&aacute;nchez&rsquo;s</b> eight years as prime minister. Polls open
+      09:00&ndash;20:00 CET; 38.7 million voters choose all 350 seats in Congress.</p>
+      <div class="polls">Final polls: Feij&oacute;o&rsquo;s PP about <b>31%</b>,
+      S&aacute;nchez&rsquo;s PSOE about <b>29%</b>, Vox about <b>18%</b>.
+      The PP and Vox together are projected past the <b>176 seats</b> needed
+      for a majority. Results come in tonight.</div>
     </div>
     <div class="art">
-      <svg width="300" height="218" viewBox="0 0 300 218" role="img" aria-label="Ballot box with a ballot">
-        <rect x="52" y="96" width="196" height="104" rx="6" fill="#1b2a4a"/>
-        <rect x="52" y="96" width="196" height="26" rx="6" fill="#a31621"/>
-        <rect x="52" y="114" width="196" height="8" fill="#a31621"/>
-        <rect x="118" y="104" width="64" height="10" rx="5" fill="#f6f1e3"/>
-        <rect x="150" y="18" width="88" height="112" rx="4" fill="#fffdf4" stroke="#161616" stroke-width="2" transform="rotate(8 194 74)"/>
-        <path d="M 168 62 l 10 12 l 22 -26" fill="none" stroke="#a31621" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="rotate(8 194 74)"/>
-        <line x1="176" y1="92" x2="216" y2="92" stroke="#161616" stroke-width="3" transform="rotate(8 194 74)"/>
-        <line x1="178" y1="106" x2="210" y2="106" stroke="#161616" stroke-width="3" transform="rotate(8 194 74)"/>
-        <text x="150" y="168" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#f2c14e">VOTA</text>
+      <svg width="250" height="142" viewBox="0 0 250 150" role="img" aria-label="Ballot box with a ballot">
+        <rect x="42" y="72" width="166" height="66" rx="5" fill="#1b2a4a"/>
+        <rect x="42" y="72" width="166" height="20" rx="5" fill="#a31621"/>
+        <rect x="98" y="78" width="54" height="8" rx="4" fill="#f6f1e3"/>
+        <rect x="126" y="10" width="74" height="86" rx="4" fill="#fffdf4" stroke="#161616" stroke-width="2" transform="rotate(8 163 53)"/>
+        <path d="M 140 42 l 9 10 l 19 -22" fill="none" stroke="#a31621" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="rotate(8 163 53)"/>
+        <line x1="146" y1="68" x2="182" y2="68" stroke="#161616" stroke-width="3" transform="rotate(8 163 53)"/>
+        <text x="125" y="122" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2c14e">VOTA</text>
       </svg>
       <div class="cap">A ballot goes in: Spain decides today.</div>
     </div>
@@ -115,22 +106,8 @@
       <h3>TAIWAN: KMT 11, DPP 10 IN LOCAL VOTE</h3>
       <p>All 22 mayoral and magistrate races are counted. The Kuomintang
       takes <b>11</b>, the DPP <b>10</b> &mdash; including a gain in Taichung &mdash;
-      and an independent takes one. Voters also back nuclear power in a
-      referendum, <b>7.43m</b> yes to 4.56m no.</p>
-      <div class="art">
-        <svg width="440" height="74" viewBox="0 0 440 74" role="img" aria-label="Bar chart of seats won">
-          <text x="0" y="16" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#161616">KMT</text>
-          <rect x="52" y="4" width="242" height="16" fill="#1b2a4a"/>
-          <text x="300" y="17" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#161616">11</text>
-          <text x="0" y="40" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#161616">DPP</text>
-          <rect x="52" y="28" width="220" height="16" fill="#2e7d4f"/>
-          <text x="278" y="41" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#161616">10</text>
-          <text x="0" y="64" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#161616">IND</text>
-          <rect x="52" y="52" width="22" height="16" fill="#8a8a8a"/>
-          <text x="80" y="65" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#161616">1</text>
-          <text x="330" y="41" font-family="Liberation Sans, Arial, sans-serif" font-size="12" fill="#555">22/22 counted</text>
-        </svg>
-      </div>
+      and an independent takes one. Voters also back nuclear power,
+      <b>7.43m</b> yes to 4.56m no.</p>
     </div>
     <div class="story">
       <div class="eyebrow">Afghanistan &middot; Saturday</div>
@@ -139,18 +116,6 @@
       <b>seven students</b> and injures up to <b>99</b> people. Officials say
       the blast came from explosives stored at a mining depot next to the
       school in Asadabad; an inquiry is under way.</p>
-      <div class="art">
-        <svg width="440" height="74" viewBox="0 0 440 74" role="img" aria-label="Schoolhouse with warning burst">
-          <rect x="18" y="34" width="120" height="36" fill="#e8dcc0" stroke="#161616" stroke-width="2"/>
-          <polygon points="12,36 78,8 144,36" fill="#a31621"/>
-          <rect x="66" y="48" width="22" height="22" fill="#1b2a4a"/>
-          <rect x="30" y="44" width="16" height="14" fill="#fffdf4" stroke="#161616" stroke-width="1.5"/>
-          <rect x="108" y="44" width="16" height="14" fill="#fffdf4" stroke="#161616" stroke-width="1.5"/>
-          <polygon points="210,10 220,26 238,28 224,40 228,58 210,48 192,58 196,40 182,28 200,26" fill="#f2c14e" stroke="#a31621" stroke-width="2"/>
-          <text x="252" y="34" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#161616">7 killed</text>
-          <text x="252" y="54" font-family="Liberation Sans, Arial, sans-serif" font-size="14" fill="#333">up to 99 hurt</text>
-        </svg>
-      </div>
     </div>
   </div>
 
@@ -159,34 +124,52 @@
       <div class="eyebrow">Middle East &middot; The Gulf</div>
       <h3>U.S. DISABLES SHIP AT IRAN BLOCKADE</h3>
       <p>The U.S. military says it disabled another ship that tried to breach
-      its naval blockade of Iranian ports, as Tehran vows to break the
-      blockade and keep the Strait of Hormuz shut. It is the latest vessel
-      stopped as the standoff over the blockade deepens.</p>
+      its naval blockade of Iranian ports, as Tehran vows to break the blockade.</p>
     </div>
     <div class="art">
-      <svg width="210" height="104" viewBox="0 0 210 104" role="img" aria-label="Cargo ship on waves">
-        <path d="M 18 62 L 192 62 L 176 88 L 40 88 Z" fill="#1b2a4a"/>
-        <rect x="86" y="34" width="52" height="28" fill="#a31621"/>
-        <rect x="96" y="22" width="10" height="12" fill="#161616"/>
-        <rect x="60" y="44" width="18" height="18" fill="#f2c14e"/>
-        <path d="M 8 94 q 12 -8 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0" fill="none" stroke="#2e7d8a" stroke-width="3"/>
-        <path d="M 30 12 l 0 0" stroke="#161616" stroke-width="1"/>
-        <circle cx="176" cy="20" r="9" fill="#f2c14e"/>
+      <svg width="150" height="52" viewBox="0 0 150 52" role="img" aria-label="Cargo ship on waves">
+        <path d="M 12 30 L 138 30 L 128 44 L 28 44 Z" fill="#1b2a4a"/>
+        <rect x="62" y="14" width="38" height="16" fill="#a31621"/>
+        <rect x="44" y="20" width="13" height="10" fill="#f2c14e"/>
+        <path d="M 6 48 q 9 -6 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0" fill="none" stroke="#2e7d8a" stroke-width="2.5"/>
+        <circle cx="128" cy="10" r="7" fill="#f2c14e"/>
       </svg>
     </div>
   </div>
 
-  <div class="briefs">
-    <h4>In brief</h4>
-    <ul>
-      <li><b>CHESS &mdash;</b> Gukesh and Sindarov draw Game 4 in Geneva after 34 moves; the world title match stands level at 2&ndash;2.</li>
-      <li><b>MARKETS &mdash;</b> Wall Street closes its best week in more than a year as stocks jump after days of erratic trading.</li>
-      <li><b>JAPAN &mdash;</b> Tokyo plans defence spending of &yen;56.3 trillion over five years, a sharp rise on the current plan.</li>
-      <li><b>NEW ZEALAND &mdash;</b> The ruling coalition falls short of a majority and seeks support from a centrist party.</li>
-    </ul>
+  <div class="gridhead">Around the world &mdash; 28 more stories <span>&middot; Europe &middot; Asia &middot; Middle East &middot; Africa &middot; Americas &middot; Oceania &middot; Sport &middot; Markets</span></div>
+  <div class="grid">
+    <div class="card"><div class="tag"><i></i>Australia</div><h5>Wilson wins Victoria, ending 12 years of Labor</h5><p>Coalition takes a majority; Wilson, 36, to be premier.</p></div>
+    <div class="card"><div class="tag"><i></i>Myanmar</div><h5>Airstrikes kill dozens, school hit</h5><p>At least 30 dead at a village school, opposition says; wedding venue also hit.</p></div>
+    <div class="card"><div class="tag"><i></i>Saudi &middot; Yemen</div><h5>Saudi intercepts Houthi missiles</h5><p>Houthis claim Riyadh airport and energy sites hit; defences intercept several.</p></div>
+    <div class="card"><div class="tag"><i></i>Honduras</div><h5>Bus plunges into ravine; 9 killed</h5><p>At least nine dead and 28 hurt after a passenger bus collides with a pickup.</p></div>
+    <div class="card"><div class="tag"><i></i>Canary Islands</div><h5>14 migrants found dead on boat</h5><p>Boat carrying about 100 people rescued near the Canaries; arrivals surge.</p></div>
+    <div class="card"><div class="tag"><i></i>China</div><h5>Beijing: reunification &ldquo;cannot be stopped&rdquo;</h5><p>China&rsquo;s statement on Sunday follows Taiwan&rsquo;s local elections.</p></div>
+    <div class="card"><div class="tag"><i></i>New Zealand</div><h5>Ruling coalition short of a majority</h5><p>It seeks support from a centrist party after the election count.</p></div>
+    <div class="card"><div class="tag"><i></i>Japan</div><h5>&yen;56.3tn defence plan over five years</h5><p>Tokyo plans a sharp rise in defence spending on the current plan.</p></div>
+    <div class="card"><div class="tag"><i></i>Markets</div><h5>Wall Street&rsquo;s best week in over a year</h5><p>Stocks jump after days of erratic trading to close the week strongly.</p></div>
+    <div class="card"><div class="tag"><i></i>Chess</div><h5>Gukesh&ndash;Sindarov draw Game 4</h5><p>World title match stands level at 2&ndash;2 after the fourth game.</p></div>
+    <div class="card"><div class="tag"><i></i>Football</div><h5>Palmeiras win fourth Libertadores</h5><p>Beat Estudiantes 1&ndash;0 in the final; Sosa scores early in the second half.</p></div>
+    <div class="card"><div class="tag"><i></i>Football</div><h5>Real Madrid stunned 2&ndash;1 by Alav&eacute;s</h5><p>Home unbeaten run ends; Bellingham is sent off in the shock defeat.</p></div>
+    <div class="card"><div class="tag"><i></i>Boxing</div><h5>Kabayel keeps WBC heavyweight belt</h5><p>Stops Hysa in round two in D&uuml;sseldorf.</p></div>
+    <div class="card"><div class="tag"><i></i>Football</div><h5>Mexico and Canada reach World Cup</h5><p>Mexico beat Haiti 4&ndash;2, Canada beat Panama 4&ndash;0; both also reach LA28.</p></div>
+    <div class="card"><div class="tag"><i></i>Brazil</div><h5>Ex-Banco Master chief arrested</h5><p>Police arrest former CEO Augusto Lima in a fraud probe, sources say.</p></div>
+    <div class="card"><div class="tag"><i></i>USA</div><h5>College Board says hackers hit SAT data</h5><p>Breach exposed basic account data for some users, the SAT administrator says.</p></div>
+    <div class="card"><div class="tag"><i></i>Iran</div><h5>Report: Iran used Starlink in attacks</h5><p>Washington Post reports Iran used the satellite service against US forces.</p></div>
+    <div class="card"><div class="tag"><i></i>Kenya</div><h5>Cult leader guilty in 123 deaths</h5><p>Court finds Mackenzie guilty of manslaughter over followers who fasted to death.</p></div>
+    <div class="card"><div class="tag"><i></i>Canada</div><h5>Top court upholds Quebec Bill 21</h5><p>Supreme Court largely upholds the ban on religious symbols for public workers.</p></div>
+    <div class="card"><div class="tag"><i></i>Health</div><h5>Uganda launches mRNA Ebola trial</h5><p>Trial starts as DRC outbreak passes 12,000 cases, figures say.</p></div>
+    <div class="card"><div class="tag"><i></i>Romania</div><h5>66 more Lynx vehicles in &euro;738m deal</h5><p>Romania orders the armoured vehicles from Rheinmetall.</p></div>
+    <div class="card"><div class="tag"><i></i>Energy</div><h5>OPEC+ meets Sunday; rollover expected</h5><p>Ministers expected to leave output targets unchanged for Q1, delegates say.</p></div>
+    <div class="card"><div class="tag"><i></i>Iraq</div><h5>Customs duties cut to flat 5%</h5><p>Iraq reverses this year&rsquo;s tariff overhaul with a single rate on all imports.</p></div>
+    <div class="card"><div class="tag"><i></i>South Korea</div><h5>Births rise a record 14%</h5><p>Ministry credits marriages, not baby bonuses.</p></div>
+    <div class="card"><div class="tag"><i></i>India</div><h5>Delhi proposes seat freeze to 2051</h5><p>Centre proposes freezing Lok Sabha seat proportions for states until 2051.</p></div>
+    <div class="card"><div class="tag"><i></i>Motor racing</div><h5>Mercedes sweep Qatar GP practice</h5><p>Antonelli and Russell go fastest in final practice at the Qatar Grand Prix.</p></div>
+    <div class="card"><div class="tag"><i></i>USA</div><h5>Coastal storm floods homes</h5><p>Storm leaves homes flooded and thousands without power on the US coast.</p></div>
+    <div class="card"><div class="tag"><i></i>Defence</div><h5>Pakistan, Saudi, T&uuml;rkiye in defence talks</h5><p>Three countries advance a trilateral pact as Houthi attacks on Saudi Arabia continue.</p></div>
   </div>
 
-  <div class="foot">Sources: Reuters, AP, El Pa&iacute;s, Taiwan Central Election Commission, Chess.com &mdash; reported 28&ndash;29 November 2026</div>
+  <div class="foot"><b>32 stories</b> &middot; Sources: Reuters, AP, El Pa&iacute;s, Taiwan Central Election Commission, Chess.com &mdash; reported 28&ndash;29 November 2026 &middot; All artwork original drawn graphics</div>
 
 </div>
 </body>
